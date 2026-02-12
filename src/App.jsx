@@ -475,7 +475,7 @@ export default function App() {
             <div className="flex flex-wrap justify-center gap-6 mb-16">
               <ContactLink href="mailto:abhijitraul77@gmail.com" icon={<Mail />} text="abhijitraul77@gmail.com" />
               <ContactLink href="tel:+918010801696" icon={<Phone />} text="+91 8010801696" />
-              <ContactLink href="https://www.linkedin.com/in/abhijit-raul777" target="_blank" icon={<Linkedin />} text="LinkedIn Profile" />
+              <ContactLink href="https://www.linkedin.com/in/abhijitraul777/" target="_blank" icon={<Linkedin />} text="LinkedIn Profile" />
             </div>
 
             <div className="text-slate-600 text-sm flex flex-col items-center gap-2">
